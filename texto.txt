@@ -1,0 +1,4 @@
+Python é uma linguagem muito utilizada.
+Estou aprendendo persistência de dados com Python.
+Manipular arquivos em Python é simples e eficiente.
+Esta atividade demonstra escrita de dados em arquivos.
